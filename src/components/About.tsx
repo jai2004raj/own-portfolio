@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { GraduationCap, Code2, Database, Brain, Sparkles, MapPin, CheckCircle2 } from 'lucide-react';
+import { GraduationCap, Code2, Database, Cloud, Sparkles, MapPin, CheckCircle2 } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 
 export const About: React.FC = () => {
@@ -8,22 +8,22 @@ export const About: React.FC = () => {
     {
       icon: <GraduationCap className="w-5 h-5 text-brand-accent" />,
       title: "Academic Background",
-      description: "Master of Computer Applications (MCA) student at Dayananda Sagar College of Arts, Science and Commerce."
+      description: "Master of Computer Applications (MCA) scholar at Dayananda Sagar College of Arts, Science and Commerce (CGPA: 8.0 / 10.0)."
     },
     {
       icon: <Code2 className="w-5 h-5 text-brand-primary" />,
       title: "Full-Stack Development",
-      description: "Hands-on experience developing responsive web applications utilizing React.js, Node.js, Express, and modern JavaScript."
+      description: "Hands-on experience building responsive web applications with React.js, Node.js, Express.js, and RESTful Web Services."
     },
     {
       icon: <Database className="w-5 h-5 text-brand-emerald" />,
       title: "Databases & Schemas",
-      description: "Skilled in schema design and query optimization using both relational (MySQL) and NoSQL (MongoDB/Mongoose) databases."
+      description: "Skilled in Relational Schema Design (MySQL) and NoSQL Document Stores (MongoDB) for reliable data-driven systems."
     },
     {
-      icon: <Brain className="w-5 h-5 text-brand-purple" />,
-      title: "Problem Solving & Tech",
-      description: "Passionate about exploring AI applications, software logic, and embedded microcontrollers (Arduino Uno)."
+      icon: <Cloud className="w-5 h-5 text-brand-purple" />,
+      title: "Cloud & Hackathon Leadership",
+      description: "Experienced with GitHub, Microsoft Azure, and Vercel while leading teams to finals and Top-20 hackathon finishes."
     }
   ];
 
@@ -85,11 +85,11 @@ export const About: React.FC = () => {
                 </div>
                 <div className="flex items-center gap-2 p-2 rounded-lg bg-dark-800/60 border border-white/[0.04]">
                   <CheckCircle2 className="w-4 h-4 text-brand-primary flex-shrink-0" />
-                  <span>Applied AI Integrations</span>
+                  <span>Azure & Vercel Cloud</span>
                 </div>
                 <div className="flex items-center gap-2 p-2 rounded-lg bg-dark-800/60 border border-white/[0.04]">
                   <CheckCircle2 className="w-4 h-4 text-purple-400 flex-shrink-0" />
-                  <span>Microcontroller Prototyping</span>
+                  <span>Agile Team Leadership</span>
                 </div>
               </div>
             </div>

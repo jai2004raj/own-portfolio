@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Sparkles, Trophy, Users, Calendar, MapPin, Tag } from 'lucide-react';
+import { Sparkles, Trophy, Award, Calendar, MapPin, Tag } from 'lucide-react';
 import { ACTIVITIES_DATA } from '../data/portfolioData';
 
 export const Activities: React.FC = () => {
@@ -12,13 +12,13 @@ export const Activities: React.FC = () => {
         <div className="flex flex-col items-center text-center mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-primary/10 border border-brand-primary/20 text-brand-accent text-xs font-mono mb-4">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>05. ACTIVITIES & INITIATIVES</span>
+            <span>05. ACHIEVEMENTS & HONORS</span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading text-white tracking-tight">
-            Hackathons & Extracurriculars
+            Hackathon Honors & Leadership
           </h2>
           <p className="mt-4 text-base sm:text-lg text-gray-400 max-w-2xl">
-            Collaborative tech hackathons and community leadership activities.
+            Competitive 24-hour and multi-day international hackathon finals, rankings, and team leadership milestones.
           </p>
         </div>
 
@@ -41,7 +41,7 @@ export const Activities: React.FC = () => {
                     {idx === 0 ? (
                       <Trophy className="w-6 h-6 text-brand-accent" />
                     ) : (
-                      <Users className="w-6 h-6 text-brand-emerald" />
+                      <Award className="w-6 h-6 text-brand-emerald" />
                     )}
                   </div>
                   <span className="text-[11px] font-mono px-3 py-1 rounded-full bg-white/[0.04] text-gray-300 border border-white/[0.08]">

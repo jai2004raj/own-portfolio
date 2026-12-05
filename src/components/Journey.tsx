@@ -51,21 +51,28 @@ export const Journey: React.FC = () => {
                   <div className="ml-12 sm:ml-0 sm:w-1/2 sm:px-8 w-full">
                     <div className="glass-panel p-6 rounded-2xl border border-white/[0.08] hover:border-brand-primary/40 transition-all hover:bg-dark-800/80 group">
                       
-                      {/* Period Badge */}
-                      <div className="flex items-center justify-between gap-2 mb-2">
+                      {/* Period & Status Badges */}
+                      <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
                         <span className="inline-flex items-center gap-1.5 text-xs font-mono text-brand-accent bg-brand-primary/10 px-2.5 py-1 rounded-md border border-brand-primary/20">
                           <Calendar className="w-3 h-3" />
                           {item.period}
                         </span>
-                        {item.status && (
-                          <span className={`text-[10px] font-mono px-2 py-0.5 rounded-full ${
-                            item.status === 'Currently Pursuing'
-                              ? 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30'
-                              : 'bg-white/[0.04] text-gray-400 border border-white/[0.06]'
-                          }`}>
-                            {item.status}
-                          </span>
-                        )}
+                        <div className="flex items-center gap-1.5">
+                          {item.grade && (
+                            <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-brand-accent/15 text-brand-accent border border-brand-accent/30">
+                              {item.grade}
+                            </span>
+                          )}
+                          {item.status && (
+                            <span className={`text-[10px] font-mono px-2 py-0.5 rounded-full ${
+                              item.status === 'Currently Pursuing'
+                                ? 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30'
+                                : 'bg-white/[0.04] text-gray-400 border border-white/[0.06]'
+                            }`}>
+                              {item.status}
+                            </span>
+                          )}
+                        </div>
                       </div>
 
                       {/* Degree Title */}

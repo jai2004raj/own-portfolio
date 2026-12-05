@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Github, ExternalLink, Activity, Sparkles, Layers, Cpu, Utensils, MessageSquare, Calculator, ShieldCheck, FileSearch, Dumbbell } from 'lucide-react';
+import { Github, ExternalLink, Activity, Sparkles, Layers, Cpu, Utensils, MessageSquare, Calculator, ShieldCheck, FileSearch, Dumbbell, Network } from 'lucide-react';
 import { ProjectItem } from '../types';
 
 interface ProjectCardProps {
@@ -12,6 +12,56 @@ interface ProjectCardProps {
 // Abstract UI Preview Visuals
 const renderAbstractVisual = (type: ProjectItem['abstractVisualType']) => {
   switch (type) {
+    case 'neuralnexus':
+      return (
+        <div className="h-44 sm:h-52 w-full bg-gradient-to-br from-dark-800 via-[#0d1428] to-[#171235] p-4 flex flex-col justify-between relative overflow-hidden border-b border-indigo-500/20 select-none">
+          <div className="absolute -right-8 -top-8 w-36 h-36 rounded-full bg-indigo-500/20 blur-2xl" />
+          <div className="absolute -left-8 -bottom-8 w-36 h-36 rounded-full bg-cyan-500/15 blur-2xl" />
+
+          {/* Top Bar */}
+          <div className="flex items-center justify-between z-10">
+            <div className="flex items-center gap-2">
+              <div className="p-1.5 rounded-lg bg-indigo-500/20 border border-indigo-500/30">
+                <Network className="w-4 h-4 text-brand-accent" />
+              </div>
+              <span className="text-xs font-mono font-bold text-white tracking-wide">NeuralNexus Sprint Hub</span>
+            </div>
+            <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 flex items-center gap-1">
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" /> Grand Finalist
+            </span>
+          </div>
+
+          {/* Sprint Telemetry */}
+          <div className="grid grid-cols-3 gap-2.5 z-10">
+            <div className="p-2.5 rounded-xl bg-dark-800/80 border border-white/[0.06] flex flex-col">
+              <span className="text-[10px] text-gray-400 font-mono">Hackathon</span>
+              <span className="text-sm font-bold text-brand-accent font-heading">Gateways 2026</span>
+              <span className="text-[10px] text-gray-500 font-mono mt-1">Christ Univ.</span>
+            </div>
+
+            <div className="p-2.5 rounded-xl bg-dark-800/80 border border-white/[0.06] flex flex-col">
+              <span className="text-[10px] text-gray-400 font-mono">Sprint Window</span>
+              <span className="text-sm font-bold text-emerald-400 font-heading">24-Hr Shift</span>
+              <span className="text-[10px] text-gray-500 font-mono mt-1">Sept 30 – Oct 1</span>
+            </div>
+
+            <div className="p-2.5 rounded-xl bg-dark-800/80 border border-white/[0.06] flex flex-col">
+              <span className="text-[10px] text-gray-400 font-mono">Role</span>
+              <span className="text-sm font-bold text-purple-400 font-heading">Team Lead</span>
+              <span className="text-[10px] text-gray-500 font-mono mt-1">Full-Stack Dev</span>
+            </div>
+          </div>
+
+          {/* Bottom Status Bar */}
+          <div className="z-10 bg-dark-800/60 backdrop-blur-md rounded-lg px-3 py-1.5 border border-white/[0.04] flex items-center justify-between text-[11px] text-gray-300">
+            <span className="flex items-center gap-1.5 font-mono text-[10px]">
+              <span className="w-1.5 h-1.5 rounded-full bg-brand-accent" /> END-TO-END FULL-STACK INTEGRATION
+            </span>
+            <span className="font-mono text-emerald-400 text-[10px]">Finals Qualified</span>
+          </div>
+        </div>
+      );
+
     case 'aegis':
       return (
         <div className="h-44 sm:h-52 w-full bg-gradient-to-br from-dark-800 via-[#0a1224] to-[#0c1836] p-4 flex flex-col justify-between relative overflow-hidden border-b border-blue-500/20 select-none">

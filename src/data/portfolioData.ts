@@ -2,7 +2,7 @@ import { ProjectItem, SkillCategory, EducationItem, ActivityItem } from '../type
 
 export const PERSONAL_INFO = {
   name: "JAIRAJ A",
-  role: "Full-Stack Developer & MCA Student",
+  role: "Full-Stack Developer & MCA Scholar",
   location: "Bengaluru, India",
   email: "jairajjuly@gmail.com",
   phone: "+91 9901864984",
@@ -10,137 +10,113 @@ export const PERSONAL_INFO = {
   github: "https://github.com/jai2004raj",
   linkedin: "https://www.linkedin.com/in/jairaj-a-29554a343/",
   instagram: "https://www.instagram.com/jairaj_4507/",
-  summary: "A passionate MCA student and software developer with hands-on experience in full-stack web development, database architecture, AI-oriented solutions, and embedded systems. Dedicated to building clean, scalable, and impactful applications that solve real-world problems.",
+  summary: "Driven Master of Computer Applications (MCA) scholar with a robust technical foundation in full-stack development, database architecture, and cloud platforms. Proven track record of spearheading collaborative development teams to high-pressure finals and top-20 standings in competitive 24-hour and multi-day international hackathons. Combines disciplined problem-solving and clean coding standards to engineer reliable, scalable software solutions.",
   status: "Open for Internships & Full-Stack Developer Roles",
 };
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
-    title: "Programming Languages",
+    title: "Languages",
     skills: [
       { name: "C", iconName: "Code2", levelDescription: "Core systems & structured programming" },
       { name: "Java", iconName: "Coffee", levelDescription: "Object-oriented architecture & data structures" },
-      { name: "Python", iconName: "Terminal", levelDescription: "Scripting, logic & AI integrations" },
+      { name: "Python", iconName: "Terminal", levelDescription: "Scripting, problem solving & backend logic" },
       { name: "JavaScript", iconName: "FileCode", levelDescription: "ES6+, asynchronous programming & full-stack logic" },
     ],
   },
   {
-    title: "Web Development",
+    title: "Frontend",
     skills: [
-      { name: "HTML", iconName: "Globe", levelDescription: "Semantic structuring & SEO standards" },
-      { name: "CSS", iconName: "Palette", levelDescription: "Modern styling, flexbox & grid systems" },
-      { name: "Bootstrap CSS", iconName: "Layout", levelDescription: "Rapid responsive UI component styling" },
+      { name: "HTML", iconName: "Globe", levelDescription: "Semantic structuring & web standards" },
+      { name: "CSS", iconName: "Palette", levelDescription: "Modern styling, flexbox & grid layouts" },
+      { name: "Bootstrap", iconName: "Layout", levelDescription: "Rapid responsive UI component styling" },
       { name: "React.js", iconName: "Atom", levelDescription: "Component-driven interfaces & hooks" },
+      { name: "Responsive UI Design", iconName: "Smartphone", levelDescription: "Adaptive cross-device user interfaces" },
+    ],
+  },
+  {
+    title: "Backend & Runtimes",
+    skills: [
       { name: "Node.js", iconName: "Server", levelDescription: "Scalable backend services & event-driven APIs" },
       { name: "Express.js", iconName: "Cpu", levelDescription: "RESTful routing & server-side middleware" },
+      { name: "RESTful Web Services", iconName: "Network", levelDescription: "Structured API design & backend integration" },
     ],
   },
   {
     title: "Databases",
     skills: [
-      { name: "MySQL", iconName: "Database", levelDescription: "Relational modeling, indexing & SQL queries" },
-      { name: "MongoDB", iconName: "HardDrive", levelDescription: "NoSQL document storage, schemas & aggregation" },
+      { name: "MySQL", iconName: "Database", levelDescription: "Relational Schema Design, indexing & SQL queries" },
+      { name: "MongoDB", iconName: "HardDrive", levelDescription: "NoSQL Document Store, schemas & aggregation" },
     ],
   },
   {
-    title: "Developer Tools & Platforms",
+    title: "Tools & Cloud",
     skills: [
-      { name: "Eclipse", iconName: "Binary", levelDescription: "Java IDE & enterprise development" },
-      { name: "Azure", iconName: "Cloud", levelDescription: "Cloud fundamentals & deployment" },
       { name: "GitHub", iconName: "GitBranch", levelDescription: "Version control, collaboration & repositories" },
-      { name: "Arduino IDE", iconName: "Cpu", levelDescription: "Microcontroller programming & sensor hardware" },
+      { name: "Microsoft Azure", iconName: "Cloud", levelDescription: "Cloud platforms & application services" },
+      { name: "Vercel", iconName: "Rocket", levelDescription: "Frontend & serverless full-stack deployment" },
+      { name: "Eclipse IDE", iconName: "Binary", levelDescription: "Java IDE & enterprise development" },
+    ],
+  },
+  {
+    title: "Core Competencies",
+    skills: [
+      { name: "Problem Solving & Analytical Thinking", iconName: "Brain", levelDescription: "Disciplined debugging & algorithmic reasoning" },
+      { name: "Agile Team Leadership & Coordination", iconName: "Users", levelDescription: "Cross-functional sprint & hackathon leadership" },
     ],
   },
 ];
 
 export const PROJECTS: ProjectItem[] = [
   {
-    id: "aegis-shield",
-    title: "Aegis Shield",
-    subtitle: "Security Agency Management & Workforce Allocation Platform",
+    id: "neural-nexus",
+    title: "NeuralNexus",
+    subtitle: "Team Leader & Full-Stack Developer • Gateways 2026 Finalist",
     category: "Full-Stack Project",
-    categoryBadge: "Full-Stack (MERN / TypeScript)",
-    description: "A full-stack, enterprise-grade security agency operations and workforce allocation platform featuring multi-role authentication (Admin, Worker, Company, Customer), real-time attendance tracking, shift conflict detection, payroll calculation, and operational analytics.",
-    technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Mongoose", "JWT", "Recharts"],
+    categoryBadge: "Gateways 2026 Finalist",
+    description: "Architected and led the development of NeuralNexus during the Gateways 2026 International 24-Hour Shift Hackathon organized by Christ University (Sept 30 – Oct 1, 2026). Directed end-to-end full-stack integration and sprint management under rigorous timelines, steering the team from conceptual prototyping straight into the grand final round of the competition.",
+    technologies: ["Full-Stack Integration", "RESTful Web Services", "Sprint Management", "Rapid Prototyping"],
     features: [
-      "Multi-role JWT authentication & RBAC (Admin, Worker, Company, Customer)",
-      "Automated workforce allocation engine with shift conflict detection",
-      "Attendance monitoring with real-time duty check-in/out tracking",
-      "Monthly payroll calculator with allowances, overtime, and deductions",
-      "Admin analytics command center with Recharts visual telemetry and CSV exports"
+      "Architected end-to-end full-stack integration during a 24-hour international shift hackathon",
+      "Led sprint management and cross-member coordination under rigorous timelines",
+      "Guided the build from conceptual prototyping straight into the grand final round at Christ University"
     ],
-    githubUrl: "https://github.com/jai2004raj/Aegis-sheild",
-    abstractVisualType: "aegis",
-  },
-  {
-    id: "ai-detector",
-    title: "AI Detector for Admissions Essays",
-    subtitle: "Academic Admissions & Stylometric Prose Analysis Platform",
-    category: "Full-Stack Project",
-    categoryBadge: "AI & Full-Stack (MERN)",
-    description: "A full-stack MERN application for transparent, evidence-based detection of machine-generated text in college admissions essays using statistical language modeling, token surprisal, burstiness, and stylometric telemetry.",
-    technologies: ["React", "Vite", "Node.js", "Express.js", "MongoDB", "Mongoose", "Tailwind CSS", "Statistical NLP"],
-    features: [
-      "Interactive proof heatmap with token surprisal, burstiness, and cross-entropy scoring",
-      "Explainable evidence inspector detailing sentence-level perplexity and AI clichés",
-      "Hybrid essay sensitivity detecting mixed human-written and machine-polished sections",
-      "Corpus stylometric telemetry: sentence length variance and type-token ratios",
-      "MongoDB persistence for analyzed manuscripts and reference benchmarks"
-    ],
-    githubUrl: "https://github.com/jai2004raj/AI-detector-for-admissions-essays",
-    abstractVisualType: "aidetector",
+    githubUrl: "https://github.com/jai2004raj/NeuralNexus",
+    abstractVisualType: "neuralnexus",
   },
   {
     id: "flexfit-studio",
     title: "FlexFit Studio",
-    subtitle: "Gym Management & Class Booking Platform",
+    subtitle: "Team Leader & Core Architect • i12 HR Drive Hackathon Top-20",
     category: "Full-Stack Project",
-    categoryBadge: "Full-Stack (Next.js / tRPC)",
-    description: "A full-stack gym management and fitness studio booking platform enabling members to manage memberships, book classes, use class credits, and join waitlists, while staff operate front-desk operations, manage trainers, and monitor studio revenue.",
+    categoryBadge: "Top-20 Finish (Hybrid)",
+    description: "Spearheaded the development and deployment of FlexFit Studio for the prestigious i12 HR Drive Hackathon held in hybrid mode from August 1 to August 15, 2026. Directed cross-functional team coordination, feature workflow design, and responsive interface delivery, securing a top-20 ranking among competitive participating project teams.",
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "tRPC", "Prisma", "SQLite"],
     features: [
-      "Member profile and active membership lifecycle management",
-      "Dynamic fitness class scheduling with capacity limits & waitlists",
-      "Credit-based booking system supporting corporate employee pools",
-      "Multi-role access control for Studio Admins, Trainers, and Members",
-      "Operational analytics tracking revenue, bookings, and gym attendance"
+      "Directed cross-functional team coordination across the 15-day i12 HR Drive Hackathon",
+      "Designed end-to-end feature workflows and responsive interface delivery",
+      "Secured a Top-20 ranking among competitive participating project teams",
+      "Dynamic class scheduling, membership lifecycle, waitlists, and studio operations"
     ],
     githubUrl: "https://github.com/jai2004raj/flexfit-studio",
     abstractVisualType: "flexfit",
   },
   {
-    id: "jumpman",
-    title: "JumpMan LCD Game",
-    subtitle: "Real-Time Embedded Obstacle Avoidance Game",
-    category: "Arduino Project",
-    categoryBadge: "Arduino Embedded",
-    description: "An interactive retro JumpMan game engineered on the Arduino Uno R3 platform, featuring smooth real-time obstacle avoidance gameplay rendered on a 16x2 character LCD via I2C protocol.",
-    technologies: ["Arduino Uno R3", "16×2 LCD Display", "I2C LCD Module", "Push Button Switch", "Embedded C", "Arduino IDE"],
+    id: "aegis-shield",
+    title: "Aegis Shield",
+    subtitle: "Solo Developer • Security-Oriented Software Utility",
+    category: "Full-Stack Project",
+    categoryBadge: "Security & Access Control",
+    description: "Engineered an end-to-end security-oriented software utility designed to reinforce user protection and streamlined access control. Implemented structured backend routines, secure data handling, and an intuitive user interface to optimize performance, reliable error logging, and cross-platform compatibility across modern desktop environments.",
+    technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Mongoose", "JWT", "Recharts"],
     features: [
-      "Responsive push-button jump controls with hardware debouncing",
-      "Dynamic procedural obstacle generation algorithms",
-      "Real-time scoring system and high score tracking",
-      "Optimized character bitmap rendering on 16x2 LCD via I2C protocol"
+      "Streamlined multi-role JWT access control and reinforced user protection",
+      "Structured backend routines, secure data handling, and reliable error logging",
+      "Intuitive user interface optimized for performance and cross-platform desktop compatibility",
+      "Automated workforce allocation, attendance tracking, and operational analytics"
     ],
-    githubUrl: "https://github.com/jai2004raj",
-    abstractVisualType: "jumpman",
-  },
-  {
-    id: "eduportal-ai",
-    title: "EduPortal AI Chatbot",
-    subtitle: "Educational AI Assistant",
-    category: "Front-End Project",
-    categoryBadge: "Front-End & AI",
-    description: "An interactive AI learning assistant designed for academic portals to deliver real-time learning support, subject clarification, algorithmic explanations, and student query resolution.",
-    technologies: ["HTML5", "CSS3", "JavaScript", "Responsive UI", "REST API"],
-    features: [
-      "Interactive conversational chat interface with streaming response animations",
-      "Real-time educational query answering and algorithmic problem assistance",
-      "Subject-tailored knowledge responses for students and academic curricula",
-      "Adaptive responsive design optimized for mobile and desktop screens"
-    ],
-    githubUrl: "https://github.com/jai2004raj/Eduportal-AI-Chatbot",
-    abstractVisualType: "eduportal",
+    githubUrl: "https://github.com/jai2004raj/Aegis-sheild",
+    abstractVisualType: "aegis",
   }
 ];
 
@@ -149,26 +125,37 @@ export const EDUCATION_DATA: EducationItem[] = [
     degree: "Master of Computer Applications (MCA)",
     institution: "Dayananda Sagar College of Arts, Science and Commerce",
     period: "2025 – 2027",
+    grade: "CGPA: 8.0 / 10.0",
     status: "Currently Pursuing",
-    description: "Postgraduate focus on Advanced Web Technologies, Software Engineering, Database Systems, Cloud Computing, and Applied AI.",
+    description: "Postgraduate focus on Full-Stack Development, Database Architecture, Software Engineering, and Cloud Platforms.",
   },
   {
-    degree: "Bachelor of Science (B.Sc) – Computer Science & Electronics",
+    degree: "Bachelor of Science (B.Sc. in Computer Science & Electronics)",
     institution: "The Oxford College of Science",
     period: "2022 – 2025",
+    grade: "CGPA: 7.71 / 10.0",
     status: "Completed",
-    description: "Graduated with strong foundations in Object-Oriented Programming (Java, C), Data Structures, Embedded Electronics, Microcontrollers, and Digital Logic.",
+    description: "Graduated with strong foundations in Object-Oriented Programming (Java, C), Data Structures, Database Systems, and Electronics.",
   }
 ];
 
 export const ACTIVITIES_DATA: ActivityItem[] = [
   {
-    title: "IIMST Hackathon",
-    event: "Inter-Collegiate Hackathon 2026",
-    date: "August 3, 2026",
-    location: "Dayananda Sagar University, Harohalli",
-    description: "Actively participated in the intensive collaborative hackathon, collaborating on rapid prototyping, software problem solving, and technological innovation.",
-    category: "Hackathon",
-    tags: ["Hackathon", "Rapid Prototyping", "Team Collaboration", "Problem Solving"]
+    title: "Finalist (Team Lead) — Gateways 2026",
+    event: "Christ University 24-Hour International Hackathon",
+    date: "Sept 30 – Oct 1, 2026",
+    location: "Christ University",
+    description: "Led project execution for NeuralNexus under an intensive 24-hour sprint to qualify for the tournament grand finals.",
+    category: "Hackathon Finalist",
+    tags: ["Team Lead", "24-Hour Sprint", "NeuralNexus", "International Hackathon"]
+  },
+  {
+    title: "Top-20 Finish (Team Lead) — i12 HR Drive Hackathon 2026",
+    event: "i12 HR Drive Hackathon (Hybrid)",
+    date: "Aug 1 – Aug 15, 2026",
+    location: "Hybrid Mode",
+    description: "Advanced through multiple competitive rounds to finish in the Top 20 teams while leading the architecture and delivery of FlexFit Studio.",
+    category: "Top-20 Finish",
+    tags: ["Team Lead", "Core Architect", "FlexFit Studio", "Hybrid Competition"]
   }
 ];

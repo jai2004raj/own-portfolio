@@ -1,55 +1,44 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Terminal, Sparkles, Database, Layers, Cpu, Copy, Check } from 'lucide-react';
+import { Mail, Terminal, Sparkles, Database, Layers, Cloud, Copy, Check } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 
 const CODE_SNIPPETS = {
-  healthsync: `// HealthSync Platform Controller
-const healthTracker = {
-  user: "Jairaj A",
-  stack: ["React.js", "Node.js", "MongoDB", "Express"],
-  metrics: {
-    bmi: 22.4,
-    hydrationLogs: "2500ml / 3000ml",
-    sleepTracker: "7.8 hrs",
-    workoutStatus: "Completed"
-  },
-  trackDailyWellness() {
-    return this.calculateInsights(this.metrics);
-  }
+  neuralnexus: `// NeuralNexus — Gateways 2026 Finalist
+const neuralNexus = {
+  role: "Team Leader & Full-Stack Developer",
+  event: "Christ University 24-Hour International Hackathon",
+  dates: "Sept 30 – Oct 1, 2026",
+  scope: [
+    "End-to-End Full-Stack Integration",
+    "24-Hour Sprint Management",
+    "Conceptual Prototype -> Grand Finals"
+  ],
+  outcome: "Grand Finalist"
 };`,
-  jumpman: `// JumpMan LCD Game (Arduino Uno R3)
-#include <LiquidCrystal_I2C.h>
-LiquidCrystal_I2C lcd(0x27, 16, 2);
-
-void loop() {
-  readJumpButtonState();
-  generateProceduralObstacles();
-  if (detectCollision()) {
-    triggerGameOver(currentScore);
-  } else {
-    renderFrameOnLCD();
-    currentScore++;
-  }
-}`,
-  fullstack: `// MERN REST API Architecture
-import express from 'express';
-import mongoose from 'mongoose';
-
-const app = express();
-app.use(express.json());
-
-// Verified Engineering Foundations
+  flexfit: `// FlexFit Studio — i12 HR Drive Hackathon
+const flexFitStudio = {
+  role: "Team Leader & Core Architect",
+  event: "i12 HR Drive Hybrid Hackathon (Aug 1 – Aug 15, 2026)",
+  focus: [
+    "Cross-Functional Team Coordination",
+    "Feature Workflow Design",
+    "Responsive Interface Delivery"
+  ],
+  standing: "Top-20 Teams"
+};`,
+  fullstack: `// Core Engineering Profile
 const developer = {
   name: "${PERSONAL_INFO.name}",
-  education: "MCA @ Dayananda Sagar",
-  interests: ["Full-Stack", "Applied AI", "Embedded Systems"],
+  education: "MCA @ Dayananda Sagar (CGPA: 8.0 / 10.0)",
+  stack: ["React.js", "Node.js", "Express.js", "MySQL", "MongoDB"],
+  cloud: ["Microsoft Azure", "Vercel", "GitHub"],
   readyForRoles: true
 };`
 };
 
 export const Hero: React.FC = () => {
-  const [activeTab, setActiveTab] = useState<'healthsync' | 'jumpman' | 'fullstack'>('healthsync');
+  const [activeTab, setActiveTab] = useState<'neuralnexus' | 'flexfit' | 'fullstack'>('neuralnexus');
   const [copied, setCopied] = useState(false);
 
   const handleCopyCode = () => {
@@ -96,7 +85,7 @@ export const Hero: React.FC = () => {
 
             {/* Introduction */}
             <p className="text-base sm:text-lg text-gray-400 max-w-2xl leading-relaxed font-sans">
-              Passionate about engineering reliable full-stack web applications, database architectures, and AI-oriented systems. With hands-on experience in the MERN stack and embedded prototyping, I transform real-world problems into clean, high-performance software.
+              Driven Master of Computer Applications (MCA) scholar with a strong foundation in full-stack development, database architecture, and cloud platforms. Proven track record of leading teams to grand finals and Top-20 standings in competitive hackathons.
             </p>
 
             {/* Call To Actions */}
@@ -114,9 +103,9 @@ export const Hero: React.FC = () => {
             {/* Key Highlights Bar */}
             <div className="flex flex-wrap items-center gap-6 pt-4 border-t border-white/[0.06] w-full text-xs text-gray-400">
               <div className="flex flex-wrap items-center gap-4 text-gray-500 font-mono text-[11px]">
-                <span className="flex items-center gap-1.5"><Layers className="w-3.5 h-3.5 text-brand-accent" /> MERN Stack</span>
+                <span className="flex items-center gap-1.5"><Layers className="w-3.5 h-3.5 text-brand-accent" /> React / Node / Express</span>
                 <span className="flex items-center gap-1.5"><Database className="w-3.5 h-3.5 text-brand-primary" /> MySQL / MongoDB</span>
-                <span className="flex items-center gap-1.5"><Cpu className="w-3.5 h-3.5 text-emerald-400" /> Embedded Systems</span>
+                <span className="flex items-center gap-1.5"><Cloud className="w-3.5 h-3.5 text-emerald-400" /> Azure & Vercel</span>
               </div>
             </div>
           </motion.div>
@@ -152,24 +141,24 @@ export const Hero: React.FC = () => {
               {/* Code Tabs */}
               <div className="flex items-center border-b border-white/[0.06] bg-dark-900/60 px-2 overflow-x-auto">
                 <button
-                  onClick={() => setActiveTab('healthsync')}
+                  onClick={() => setActiveTab('neuralnexus')}
                   className={`px-3 py-2 text-xs font-mono flex items-center gap-1.5 border-b-2 transition-all whitespace-nowrap ${
-                    activeTab === 'healthsync'
+                    activeTab === 'neuralnexus'
                       ? 'border-brand-accent text-brand-accent bg-white/[0.02]'
                       : 'border-transparent text-gray-400 hover:text-gray-200'
                   }`}
                 >
-                  <Sparkles className="w-3 h-3 text-brand-accent" /> HealthSync.ts
+                  <Sparkles className="w-3 h-3 text-brand-accent" /> NeuralNexus.ts
                 </button>
                 <button
-                  onClick={() => setActiveTab('jumpman')}
+                  onClick={() => setActiveTab('flexfit')}
                   className={`px-3 py-2 text-xs font-mono flex items-center gap-1.5 border-b-2 transition-all whitespace-nowrap ${
-                    activeTab === 'jumpman'
+                    activeTab === 'flexfit'
                       ? 'border-emerald-400 text-emerald-400 bg-white/[0.02]'
                       : 'border-transparent text-gray-400 hover:text-gray-200'
                   }`}
                 >
-                  <Cpu className="w-3 h-3 text-emerald-400" /> JumpMan.ino
+                  <Cloud className="w-3 h-3 text-emerald-400" /> FlexFit.ts
                 </button>
                 <button
                   onClick={() => setActiveTab('fullstack')}

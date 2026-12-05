@@ -17,7 +17,12 @@ import {
   Cloud, 
   GitBranch, 
   Wrench,
-  Sparkles
+  Sparkles,
+  Smartphone,
+  Network,
+  Rocket,
+  Brain,
+  Users
 } from 'lucide-react';
 import { SKILL_CATEGORIES } from '../data/portfolioData';
 
@@ -32,13 +37,18 @@ const getSkillIcon = (iconName: string) => {
     case 'Palette': return <Palette className="w-5 h-5 text-blue-400" />;
     case 'Layout': return <Layout className="w-5 h-5 text-purple-400" />;
     case 'Atom': return <Atom className="w-5 h-5 text-cyan-400" />;
+    case 'Smartphone': return <Smartphone className="w-5 h-5 text-teal-400" />;
     case 'Server': return <Server className="w-5 h-5 text-emerald-400" />;
     case 'Cpu': return <Cpu className="w-5 h-5 text-indigo-400" />;
+    case 'Network': return <Network className="w-5 h-5 text-sky-400" />;
     case 'Database': return <Database className="w-5 h-5 text-blue-500" />;
     case 'HardDrive': return <HardDrive className="w-5 h-5 text-green-500" />;
     case 'Binary': return <Binary className="w-5 h-5 text-rose-400" />;
     case 'Cloud': return <Cloud className="w-5 h-5 text-sky-400" />;
+    case 'Rocket': return <Rocket className="w-5 h-5 text-white" />;
     case 'GitBranch': return <GitBranch className="w-5 h-5 text-orange-500" />;
+    case 'Brain': return <Brain className="w-5 h-5 text-purple-400" />;
+    case 'Users': return <Users className="w-5 h-5 text-emerald-400" />;
     default: return <Wrench className="w-5 h-5 text-brand-accent" />;
   }
 };

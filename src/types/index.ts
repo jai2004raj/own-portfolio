@@ -9,7 +9,7 @@ export interface ProjectItem {
   features: string[];
   githubUrl?: string;
   liveDemoUrl?: string;
-  abstractVisualType: 'aegis' | 'aidetector' | 'flexfit' | 'eduportal' | 'jumpman' | 'calculator' | 'healthsync' | 'foodmgmt';
+  abstractVisualType: 'neuralnexus' | 'aegis' | 'aidetector' | 'flexfit' | 'eduportal' | 'jumpman' | 'calculator' | 'healthsync' | 'foodmgmt';
 }
 
 export interface SkillCategory {
@@ -25,6 +25,7 @@ export interface EducationItem {
   degree: string;
   institution: string;
   period: string;
+  grade?: string;
   status?: string;
   description?: string;
   courses?: string[];
